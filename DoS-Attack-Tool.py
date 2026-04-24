@@ -26,6 +26,10 @@ def target_ip():
 
 pull = input ("Puxar Repositórios de sites: E.G., Github, Microsoft, PicPay, Amazon, Apple, Nvidia, Instagram, Facebook, Netflix, Crunchyroll, Etc: ")
 
+def data_extraction():
+
+	pull.repositories = data_extraction ("Sites alvos: ")
+
 print ("Puxando Repositórios de sites...")
 
 print ("Dados puxados com sucesso.")
